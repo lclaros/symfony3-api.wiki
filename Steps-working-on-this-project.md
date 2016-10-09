@@ -1,4 +1,4 @@
-# After creation
+# Create a ne wproject in symfony3
 Downloading Symfony...
 
     5.15 MB/5.15 MB ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  100%
@@ -32,3 +32,12 @@ Downloading Symfony...
 Thanks guys, it turns out that it was indeed the php-xml package, so the following solved the problem:
 
 ### sudo apt-get install php-xml
+
+# Install sqlite in php7
+up vote
+4
+down vote
+For PHP7, use
+
+sudo apt-get install php7.0-sqlite3
+and restart Apache
